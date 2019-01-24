@@ -69,3 +69,6 @@
 	// 绑定子item数据（V 为传进来的子对象泛型） 
 	public abstract void onBindSubHolder(SubItemViewHolder holder, V v, int subIndex, int groupIndex, int position);
 ```
+
+### 效果：
+![](https://img-blog.csdnimg.cn/20190124142702498.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzIyMDkwMDcz,size_16,color_FFFFFF,t_70)
